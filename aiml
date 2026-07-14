@@ -1,0 +1,3 @@
+a=int(intput("enter number")
+b=int(intput("enter number")
+print sum
